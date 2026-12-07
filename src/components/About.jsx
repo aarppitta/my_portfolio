@@ -59,6 +59,10 @@ export default function About() {
               </div>
               <p className="mt-3 font-mono text-sm text-bone-100">{profile.rolesAvailableFor}</p>
               <p className="mt-1 text-xs text-bone-400">Remote · Contract · Relocation</p>
+              <div className="mt-4 border-t border-ink-700 pt-4">
+                <span className="eyebrow">Languages</span>
+                <p className="mt-2 text-sm text-bone-200">{profile.languages}</p>
+              </div>
             </div>
           </Reveal>
         </div>

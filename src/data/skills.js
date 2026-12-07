@@ -1,11 +1,11 @@
 export const skillGroups = [
   {
     label: 'Programming',
-    items: ['Python', 'TypeScript', 'JavaScript', 'FastAPI', 'Django', 'Node.js', 'Express.js', 'Angular', 'React.js'],
+    items: ['Python', 'TypeScript', 'JavaScript', 'FastAPI', 'Django', 'Node.js', 'Express.js', 'Angular', 'React'],
   },
   {
     label: 'Industrial & OT',
-    items: ['SCADA', 'WebSCADA', 'OPC', 'OPC UA', 'Modbus', 'FINS', 'PLC Communication', 'IIoT', '21 CFR Part 11', 'LabVIEW Connectivity'],
+    items: ['SCADA', 'WebSCADA', 'OPC', 'OPC UA', 'Modbus', 'FINS', 'PLC data acquisition', 'IIoT', '21 CFR Part 11', 'LabVIEW Connectivity'],
   },
   {
     label: 'Databases & Cloud',

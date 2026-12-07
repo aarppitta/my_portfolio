@@ -33,7 +33,22 @@ export default function Experience() {
           </div>
 
           <ol className="space-y-12">
-            {experience.map((job, i) => (
+            {experience.map((job, i) =>
+              job.type === 'break' ? (
+              <li key={'break' + job.period} className="relative">
+                <Reveal delay={i * 0.05}>
+                  <span className="absolute -left-[27px] sm:-left-[51px] top-1 grid h-6 w-6 place-items-center">
+                    <span className="h-2 w-2 rounded-full border border-ink-500 bg-ink-900" />
+                  </span>
+                  <div className="flex flex-col gap-1 rounded-xl border border-dashed border-ink-700 px-6 py-4 sm:flex-row sm:items-center sm:gap-6">
+                    <span className="shrink-0 font-mono text-xs uppercase tracking-[0.18em] text-bone-400">
+                      {job.period}
+                    </span>
+                    <span className="text-sm italic text-bone-300">{job.note}</span>
+                  </div>
+                </Reveal>
+              </li>
+              ) : (
               <li key={job.company + job.period} className="relative">
                 <Reveal delay={i * 0.05}>
                   <span className="absolute -left-[27px] sm:-left-[51px] top-2 grid h-6 w-6 place-items-center rounded-full border border-accent-500/40 bg-ink-900">
@@ -75,7 +90,8 @@ export default function Experience() {
                   </div>
                 </Reveal>
               </li>
-            ))}
+              )
+            )}
           </ol>
         </div>
       </div>
