@@ -57,7 +57,7 @@ export const projects = [
     tag: 'Full Stack',
     featured: false,
     description:
-      'Web app that collects software jobs in Germany from 75+ company career sites and recruiter job pages, removes duplicates and hides closed jobs. Scores each job against the CV, shows missing skills, tracks applications, interviews and follow-ups, creates German/EU-format CVs and cover letters, and fills company application forms automatically with Playwright.',
-    stack: ['Python', 'FastAPI', 'PostgreSQL', 'React', 'TypeScript', 'Playwright'],
+      'Web app that collects software jobs in Germany from 75+ company career sites and recruiter job pages, removes duplicates and hides closed jobs. Scores each job against the CV, shows missing skills, tracks applications, interviews and follow-ups, creates German/EU-format CVs and cover letters, and fills company application forms automatically with Playwright. LLM features (Anthropic API): structured job-description extraction and company research with verified sources. Live on Vercel with a Supabase PostgreSQL database.',
+    stack: ['Python', 'FastAPI', 'PostgreSQL', 'React', 'TypeScript', 'Playwright', 'LLM (Anthropic API)'],
   },
 ];

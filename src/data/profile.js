@@ -1,8 +1,8 @@
 // Single source of truth for personal info. Replace TODO values before deploying.
 export const profile = {
   name: 'Arpita Chaudhari',
-  title: 'Industrial Software Engineer',
-  subtitle: 'IIoT & OT Systems · Python · FastAPI · Angular · OPC-UA',
+  title: 'Python & Full-Stack Software Engineer',
+  subtitle: 'Python · FastAPI · Angular/React · LLM apps · Industrial data (OPC-UA)',
   location: 'Ahmedabad, India',
   email: 'arpitachaudhari29@gmail.com',
   // TODO: replace with real URLs before publishing
@@ -14,8 +14,8 @@ export const profile = {
   tagline:
     'I build industrial software — WebSCADA platforms, custom OPC servers and 21 CFR Part 11-compliant systems for pharma and manufacturing.',
   about:
-    "I'm an Industrial Software Engineer with hands-on expertise in IIoT systems, WebSCADA platforms and industrial protocol communication. I build custom Python-based OPC servers, 21 CFR Part 11-compliant WebSCADA applications, OPC-UA tag management tools and Windows service-packaged deployments for pharmaceutical and manufacturing environments. I work across Angular and FastAPI for full-stack industrial applications, lead junior engineers, and deliver production-grade systems end-to-end. I hold an MSc in Computer Science from the University of Greenwich, London.",
-  rolesAvailableFor: 'UK · EU · UAE · Canada · Australia',
+    "I'm an Industrial Software Engineer with hands-on expertise in IIoT systems, WebSCADA platforms and industrial protocol communication. I build custom Python-based OPC servers, 21 CFR Part 11-compliant WebSCADA applications, OPC-UA tag management tools and Windows service-packaged deployments for pharmaceutical and manufacturing environments. I work across Angular and FastAPI for full-stack industrial applications, lead junior engineers, and deliver production-grade systems end-to-end. I also build LLM features in production (structured extraction and company research in my job-search platform), and I'm now building RAG and agent applications on industrial data. I hold an MSc in Computer Science from the University of Greenwich, London.",
+  rolesAvailableFor: 'Remote (from India) · EU · UK · UAE · Canada · Australia',
   stats: [
     { value: '2+', label: 'Years Experience' },
     { value: '10+', label: 'Projects Shipped' },
@@ -26,6 +26,7 @@ export const profile = {
     'System Software Engineer',
     'IIoT & WebSCADA Developer',
     'Python · FastAPI · Angular',
+    'LLM & AI Applications',
     'Full Stack Developer',
   ],
 };

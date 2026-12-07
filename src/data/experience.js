@@ -2,7 +2,7 @@ export const experience = [
   {
     company: 'Kevision Systems',
     role: 'System Software Engineer — Industrial Automation',
-    period: 'April 2026 — Present',
+    period: 'April 2026 — November 2026',
     location: 'Ahmedabad, India',
     bullets: [
       'Design and develop industrial automation software — WebSCADA platforms, OPC servers, SCADA interfaces and pharma machine data-logging tools for manufacturing environments.',
